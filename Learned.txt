@@ -1,0 +1,7 @@
+Everything in Unix is a file
+Two types of Sockets
+	Steam Sockets SOCK_STEAM
+	Datagram Sockets SOCK_DGRAM
+
+Steam sockets use TCP/IP and maintain a connection
+Datagram Sockers use UDP and doesn't Maintain connect 7you just slap a IP on a Data pack and send it over like a MAIL
